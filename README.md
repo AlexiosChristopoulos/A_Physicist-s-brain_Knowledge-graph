@@ -100,7 +100,7 @@ This classification groups concepts by the broad topic of the corpus that this c
 
 <a id="net"></a>
 
-![Figure 1](network-light.png)
+![Figure 1](Figures/network-light.png)
 
 **Figure 1.** Broad topic network. Color and clustering show subject assignments. Each line depicts a relationship record, with possible overlap.
 
@@ -128,7 +128,7 @@ This classification groups concepts by the main question that the scientific pub
 | Relaxation and memory | 420 |
 | Phases, constraints and driven matter | 458 |
 
-![Research question network](partition-0.png)
+![Research question network](Figures/partition-0.png)
 
 **Figure 2(a).** Network clustered by research question.
 
@@ -146,7 +146,7 @@ This classification groups concepts by the setting documented in their sources. 
 | Frameworks spanning settings | 50 |
 | Setting unassigned | 63 |
 
-![Physical setting network](partition-1.png)
+![Physical setting network](Figures/partition-1.png)
 
 **Figure 2(b).** Network clustered by physical setting.
 
@@ -163,7 +163,7 @@ This classification groups concepts by the principal methods in their sources. R
 | Continuum and statistical theories | 444 |
 | Spectra, symmetries and constraints | 328 |
 
-![Theoretical approach network](partition-2.png)
+![Theoretical approach network](Figures/partition-2.png)
 
 **Figure 2(c).** Network clustered by theoretical approach.
 
@@ -178,7 +178,7 @@ Figure 3 shows growth by broad topic. Appendix [A](#app-partition-analysis) show
 
 <a id="growth"></a>
 
-![Figure 3](markdown-figures/groups.png)
+![Figure 3](Figures/groups.png)
 
 **Figure 3.** Cumulative concepts and internal relationships by broad topic, followed by all relationships per covered concept. The final ratio is $1731/1544=1.12$.
 
@@ -186,7 +186,7 @@ We use a **power law** to summarize how coverage changes with page count. In $C(
 
 <a id="raw"></a>
 
-![Figure 4](markdown-figures/endpoints.png)
+![Figure 4](Figures/endpoints.png)
 
 **Figure 4.** Cumulative concept counts at paper endpoints and fitted power laws.
 
@@ -210,7 +210,7 @@ Figure 5 shows three curves fitted to the same centered 200-page moving average 
 
 <a id="smooth"></a>
 
-![Figure 5](markdown-figures/smoothed.png)
+![Figure 5](Figures/smoothed.png)
 
 **Figure 5.** Cumulative concept coverage at paper endpoints, its centered 200-page moving average, and fitted curves.
 
@@ -261,7 +261,7 @@ In the tables, **crossing share** is the number of links from a subject to other
 
 <a id="partition-growth-0"></a>
 
-![Figure 6](partition-analysis-0.png)
+![Figure 6](Figures/partition-analysis-0.png)
 
 **Figure 6.** Growth by research question.
 
@@ -277,7 +277,7 @@ In the tables, **crossing share** is the number of links from a subject to other
 
 <a id="partition-growth-1"></a>
 
-![Figure 7](partition-analysis-1.png)
+![Figure 7](Figures/partition-analysis-1.png)
 
 **Figure 7.** Growth by physical setting.
 
@@ -294,7 +294,7 @@ Frameworks spanning settings have the highest crossing share of any subject in t
 
 <a id="partition-growth-2"></a>
 
-![Figure 8](partition-analysis-2.png)
+![Figure 8](Figures/partition-analysis-2.png)
 
 **Figure 8.** Growth by theoretical approach.
 
@@ -317,7 +317,7 @@ The tables give the fitted amplitude $A$ and exponent $\alpha$ for each subject.
 
 <a id="subject-power-laws-0"></a>
 
-![Figure 9](markdown-figures/subject-power-laws-0.png)
+![Figure 9](Figures/subject-power-laws-0.png)
 
 **Figure 9.** Broad topic (Figure 1). Each row compares one subject on the same count scale in both panels.
 
@@ -332,7 +332,7 @@ The tables give the fitted amplitude $A$ and exponent $\alpha$ for each subject.
 
 <a id="subject-power-laws-1"></a>
 
-![Figure 10](markdown-figures/subject-power-laws-1.png)
+![Figure 10](Figures/subject-power-laws-1.png)
 
 **Figure 10.** Research question. Each row compares one subject on the same count scale in both panels.
 
@@ -348,7 +348,7 @@ The tables give the fitted amplitude $A$ and exponent $\alpha$ for each subject.
 
 <a id="subject-power-laws-2"></a>
 
-![Figure 11](markdown-figures/subject-power-laws-2.png)
+![Figure 11](Figures/subject-power-laws-2.png)
 
 **Figure 11.** Physical setting. Each row compares one subject on the same count scale in both panels.
 
@@ -363,7 +363,7 @@ The tables give the fitted amplitude $A$ and exponent $\alpha$ for each subject.
 
 <a id="subject-power-laws-3"></a>
 
-![Figure 12](markdown-figures/subject-power-laws-3.png)
+![Figure 12](Figures/subject-power-laws-3.png)
 
 **Figure 12.** Theoretical approach. Each row compares one subject on the same count scale in both panels.
 

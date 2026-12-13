@@ -1,0 +1,77 @@
+Perspective,Subject,Predictor,Window,Scale,Checkpoints,First x,Last x,Amplitude,Exponent,R2 log
+Original subjects (Figure 1),"Circuits, information & methods",Papers included,Full,66,66,1,66,145.36449721343524,0.590755322721042,0.7980706953430334
+Original subjects (Figure 1),"Circuits, information & methods",Papers included,Late,66,24,43,66,214.5950251057063,1.9231461862256602,0.8873597517326909
+Original subjects (Figure 1),"Circuits, information & methods",Cumulative PDF pages,Full,3000,66,65,3678,129.3001243828958,0.5495778262795032,0.834514782698448
+Original subjects (Figure 1),"Circuits, information & methods",Cumulative PDF pages,Late,3000,24,2560,3678,132.85400236442973,2.0000188552698708,0.8317076748715468
+Original subjects (Figure 1),"Transport, CFT & fluctuations",Papers included,Full,66,66,1,66,383.1002922279487,1.9378665495286433,0.923840894714166
+Original subjects (Figure 1),"Transport, CFT & fluctuations",Papers included,Late,66,24,43,66,578.8259465051607,2.4189071541920453,0.7326125005321481
+Original subjects (Figure 1),"Transport, CFT & fluctuations",Cumulative PDF pages,Full,3000,66,65,3678,256.6222874618106,1.7824408263557237,0.9443418687947406
+Original subjects (Figure 1),"Transport, CFT & fluctuations",Cumulative PDF pages,Late,3000,24,2560,3678,315.7228268061379,2.5789298737526014,0.7216762138331129
+Original subjects (Figure 1),"Open systems, memory & driving",Papers included,Full,66,58,9,66,550.7153432091695,2.2257370499015448,0.8986148466490194
+Original subjects (Figure 1),"Open systems, memory & driving",Papers included,Late,66,24,43,66,454.4307507667049,0.5695785377020528,0.7355559422639831
+Original subjects (Figure 1),"Open systems, memory & driving",Cumulative PDF pages,Full,3000,58,361,3678,306.4407193260278,1.7860629914885642,0.872626429742979
+Original subjects (Figure 1),"Open systems, memory & driving",Cumulative PDF pages,Late,3000,24,2560,3678,394.2813210680632,0.5916495568388523,0.6878044186942281
+Original subjects (Figure 1),Mpemba & symmetry,Papers included,Full,66,54,13,66,25.531616733091983,0.15336943821244398,0.13233141853967334
+Original subjects (Figure 1),Mpemba & symmetry,Papers included,Late,66,24,43,66,24.0,0.0,
+Original subjects (Figure 1),Mpemba & symmetry,Cumulative PDF pages,Full,3000,54,492,3678,24.681483159967108,0.1385088834365295,0.1598036457635731
+Original subjects (Figure 1),Mpemba & symmetry,Cumulative PDF pages,Late,3000,24,2560,3678,24.0,0.0,
+Original subjects (Figure 1),"Localization, scars & Floquet",Papers included,Full,66,49,18,66,173.60565098899147,2.1312505589133126,0.7277842819964657
+Original subjects (Figure 1),"Localization, scars & Floquet",Papers included,Late,66,24,43,66,394.08286519406636,6.253257263854126,0.85742373378055
+Original subjects (Figure 1),"Localization, scars & Floquet",Cumulative PDF pages,Full,3000,49,825,3678,100.58515198257464,1.7917094050705678,0.6866016652087634
+Original subjects (Figure 1),"Localization, scars & Floquet",Cumulative PDF pages,Late,3000,24,2560,3678,81.03348430538682,6.975392373918124,0.924586592314238
+Original subjects (Figure 1),Fractons & constraints,Papers included,Full,66,48,19,66,30.144876002999023,0.11852050271367003,0.16359058387682213
+Original subjects (Figure 1),Fractons & constraints,Papers included,Late,66,24,43,66,29.0,0.0,
+Original subjects (Figure 1),Fractons & constraints,Cumulative PDF pages,Full,3000,48,896,3678,29.351935729759404,0.1128166138047588,0.19422416025029876
+Original subjects (Figure 1),Fractons & constraints,Cumulative PDF pages,Late,3000,24,2560,3678,29.0,0.0,
+Research question,Information and state characterization,Papers included,Full,66,66,1,66,119.3971631750187,0.4984651261030974,0.8026566802887345
+Research question,Information and state characterization,Papers included,Late,66,24,43,66,126.03989863472218,0.6015204926623956,0.28185134665638933
+Research question,Information and state characterization,Cumulative PDF pages,Full,3000,66,65,3678,108.21301875512124,0.46428561107529404,0.8413569130632794
+Research question,Information and state characterization,Cumulative PDF pages,Late,3000,24,2560,3678,108.88594689493505,0.5485327805836354,0.20311959900446674
+Research question,Transport and fluctuations,Papers included,Full,66,66,1,66,383.1002922279487,1.9378665495286433,0.923840894714166
+Research question,Transport and fluctuations,Papers included,Late,66,24,43,66,578.8259465051607,2.4189071541920453,0.7326125005321481
+Research question,Transport and fluctuations,Cumulative PDF pages,Full,3000,66,65,3678,256.6222874618106,1.7824408263557237,0.9443418687947406
+Research question,Transport and fluctuations,Cumulative PDF pages,Late,3000,24,2560,3678,315.7228268061379,2.5789298737526014,0.7216762138331129
+Research question,Relaxation and memory,Papers included,Full,66,65,2,66,384.2915733389203,2.0041406397203425,0.8918419591075731
+Research question,Relaxation and memory,Papers included,Late,66,24,43,66,479.31791648240306,2.4142819969238176,0.9074993188409789
+Research question,Relaxation and memory,Cumulative PDF pages,Full,3000,65,121,3678,239.1240459595005,1.7466293774386135,0.8752039308438218
+Research question,Relaxation and memory,Cumulative PDF pages,Late,3000,24,2560,3678,260.640418496763,2.662822431260002,0.9567139974786417
+Research question,"Phases, constraints and driven matter",Papers included,Full,66,49,18,66,546.8695364737995,2.22367282662074,0.9452907768217661
+Research question,"Phases, constraints and driven matter",Papers included,Late,66,24,43,66,443.51413880131724,1.4041346235843633,0.8029038952834335
+Research question,"Phases, constraints and driven matter",Cumulative PDF pages,Full,3000,49,825,3678,315.24433513342836,1.929613154126268,0.9501675596210426
+Research question,"Phases, constraints and driven matter",Cumulative PDF pages,Late,3000,24,2560,3678,312.03520503396777,1.4920301890679382,0.7856492274245688
+Physical setting,Circuit and measurement protocols,Papers included,Full,66,66,1,66,79.73878961430732,0.3271489059548698,0.8031675090948373
+Physical setting,Circuit and measurement protocols,Papers included,Late,66,24,43,66,79.22542979361538,0.0705135549530926,0.45748010498040037
+Physical setting,Circuit and measurement protocols,Cumulative PDF pages,Full,3000,66,65,3678,74.33745173557901,0.29783785664461887,0.8043119762723872
+Physical setting,Circuit and measurement protocols,Cumulative PDF pages,Late,3000,24,2560,3678,77.86407237033089,0.06812941454012016,0.3701039362567944
+Physical setting,Open and reservoir-coupled systems,Papers included,Full,66,58,9,66,773.5197023985178,2.3395035500392973,0.9021839957907096
+Physical setting,Open and reservoir-coupled systems,Papers included,Late,66,24,43,66,704.6746022411891,0.907299135633859,0.8678419483812562
+Physical setting,Open and reservoir-coupled systems,Cumulative PDF pages,Full,3000,58,361,3678,415.8735365590847,1.869072113587416,0.8683778903483566
+Physical setting,Open and reservoir-coupled systems,Cumulative PDF pages,Late,3000,24,2560,3678,562.0277312115895,0.9428597991185537,0.8121968130408963
+Physical setting,Isolated and coherently driven matter,Papers included,Full,66,66,1,66,530.1872667481772,1.9740179227212973,0.9280895676738629
+Physical setting,Isolated and coherently driven matter,Papers included,Late,66,24,43,66,775.5582976806168,3.968601064880437,0.9432804603774256
+Physical setting,Isolated and coherently driven matter,Cumulative PDF pages,Full,3000,66,65,3678,352.6592991069748,1.8162324315369056,0.9492489242191651
+Physical setting,Isolated and coherently driven matter,Cumulative PDF pages,Late,3000,24,2560,3678,285.1899411339896,4.355951336651909,0.9848257295736048
+Physical setting,Frameworks spanning settings,Papers included,Full,66,54,13,66,53.17868577716422,1.741728462688004,0.9169182121004943
+Physical setting,Frameworks spanning settings,Papers included,Late,66,24,43,66,52.88373199438039,1.863304761450192,0.7576195305801623
+Physical setting,Frameworks spanning settings,Cumulative PDF pages,Full,3000,54,492,3678,34.23490433722956,1.441884819372654,0.9304155324003743
+Physical setting,Frameworks spanning settings,Cumulative PDF pages,Late,3000,24,2560,3678,33.24645733064548,1.9287043367378074,0.703464339776851
+Physical setting,Setting unassigned,Papers included,Full,66,45,22,66,55.296906894664815,2.1042023253210664,0.7893010151933831
+Physical setting,Setting unassigned,Papers included,Late,66,24,43,66,48.679078781064526,1.4799134591654834,0.5268712871610843
+Physical setting,Setting unassigned,Cumulative PDF pages,Full,3000,45,1078,3678,33.333376152270915,1.9455518037632873,0.8182769850848756
+Physical setting,Setting unassigned,Cumulative PDF pages,Late,3000,24,2560,3678,33.75024455755621,1.4819752142304023,0.4578689263568433
+Theoretical approach,Quantum information and state representations,Papers included,Full,66,66,1,66,175.3966934672408,0.6806054592037969,0.8039940805274325
+Theoretical approach,Quantum information and state representations,Papers included,Late,66,24,43,66,215.12643764592036,0.9131690936016477,0.7131552605968605
+Theoretical approach,Quantum information and state representations,Cumulative PDF pages,Full,3000,66,65,3678,153.71268917246806,0.6368003814112791,0.8503900638446855
+Theoretical approach,Quantum information and state representations,Cumulative PDF pages,Late,3000,24,2560,3678,171.39319479991659,0.940951393324114,0.6562109296892265
+Theoretical approach,Reduced dynamics and response,Papers included,Full,66,58,9,66,584.3274498144484,2.0085989562922055,0.9267184122001422
+Theoretical approach,Reduced dynamics and response,Papers included,Late,66,24,43,66,511.099876212462,0.9431505207518978,0.7451636671314218
+Theoretical approach,Reduced dynamics and response,Cumulative PDF pages,Full,3000,58,361,3678,344.6167282475685,1.6136528593059294,0.9019666711402445
+Theoretical approach,Reduced dynamics and response,Cumulative PDF pages,Late,3000,24,2560,3678,404.23319654488904,0.9686179946907985,0.6811176245410484
+Theoretical approach,Continuum and statistical theories,Papers included,Full,66,66,1,66,340.0531908286927,1.8905003177781539,0.9119676555870971
+Theoretical approach,Continuum and statistical theories,Papers included,Late,66,24,43,66,544.3862289742304,2.518780377689936,0.688444129214436
+Theoretical approach,Continuum and statistical theories,Cumulative PDF pages,Full,3000,66,65,3678,229.59906046246724,1.7365728828571179,0.9297399856794839
+Theoretical approach,Continuum and statistical theories,Cumulative PDF pages,Late,3000,24,2560,3678,289.39818186050627,2.69988801975744,0.6854992759544524
+Theoretical approach,"Spectra, symmetries and constraints",Papers included,Full,66,65,2,66,237.2541152264097,2.27115638570186,0.8113394648927543
+Theoretical approach,"Spectra, symmetries and constraints",Papers included,Late,66,24,43,66,393.87183265502864,4.745443539883399,0.8657977116965896
+Theoretical approach,"Spectra, symmetries and constraints",Cumulative PDF pages,Full,3000,65,121,3678,147.22912201906686,2.0582695874874872,0.8609724664640906
+Theoretical approach,"Spectra, symmetries and constraints",Cumulative PDF pages,Late,3000,24,2560,3678,118.6790661564296,5.278600354236096,0.9283842759269656

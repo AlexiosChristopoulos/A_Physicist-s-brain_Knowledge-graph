@@ -28,15 +28,17 @@ The corpus comprises 66 distinct sources ([P01–P66 in the corpus list](corpus-
 The nodes can be  **concept**, **mathematical expression**, or **historical event** . The LLM defines them based on the literature as follows. A **concept**
 is a distinct idea, result, or method given a stable identifier and a short definition, a **mathematical expression**  mathematical relationship, and a **historical event**  is chronological information about scientific discoveries. A **relationship** is a directed link between two nodes and all of them are established based on what the literaure suggests. A link marked **synthesis** records an interpretation made while assembling the graph(it is not directly mentioned in the literature but the LLM deduced this connections based on the context).
 
-| Graph element | What it records | Count |
-| :--- | :--- | ---: |
-| Sources | Corpus reviews, lectures, colloquia and tutorials | 66 |
-| Concept nodes | Concepts with stable IDs, definitions and source locations | 1,544 |
-| Concept relationships | Typed links between concepts, with evidence and qualifications | 1,731 |
-| Mathematical records | Equations and other mathematical statements indexed from the sources | 1,754 |
-| Mathematics-to-concept links | Connections between mathematical records and the concepts they describe | 3,053 |
-| Historical records | Source-indexed historical relations | 758 |
-| History-to-concept links | Connections between historical records and relevant concepts | 1,515 |
+| Graph element | What it records | Count | Representation in `graph.json` |
+| :--- | :--- | ---: | :--- |
+| Sources | Corpus reviews, lectures, colloquia and tutorials | 66 | `P01` — `P` identifies a paper or other corpus source. `01` is its source number. |
+| Concept nodes | Concepts with stable IDs, definitions and source locations | 1,544 | `C123` — `C` identifies a concept. `123` is its assigned concept number. |
+| Concept relationships | Typed links between concepts, with evidence and qualifications | 1,731 | `C01 → C07` (`constrains`) — stored as `from`, `relation`, and `to` fields. |
+| Mathematical records | Equations and other mathematical statements indexed from the sources | 1,754 | `M01` — `M` identifies a mathematical record. `01` is its record number. |
+| Mathematics-to-concept links | Connections between mathematical records and the concepts they describe | 3,053 | `M01 → C09` (`defines`) — the mathematical record points to the concept. |
+| Historical records | Source-indexed historical relations | 758 | `H01` — `H` identifies a historical record. `01` is its record number. |
+| History-to-concept links | Connections between historical records and relevant concepts | 1,515 | `H01 → C03` (`historical-context-for`) — the historical record points to the concept. |
+
+A concept keeps the same ID across all four subject classifications. Its source papers are recorded separately.
 
 Of the 1,731 concept relationships, 235 are marked as synthesis. Distinct relationship records between the same endpoints count separately. The connectivity and growth analyses use the concept relationships.
 
